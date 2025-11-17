@@ -1,0 +1,5 @@
+{
+  "name": "xget",
+  "outputDirectory": "./public",
+  "nodeVersion": "20.18.0"
+}
